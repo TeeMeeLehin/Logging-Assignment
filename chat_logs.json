@@ -1,1 +1,52 @@
-{"timestamp": "2026-02-09T15:12:53.486979", "level": "ERROR", "type": "exception", "error_message": "Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}", "metadata": {"user_id": "d7b82502-873c-43fd-8a55-8ead6e83d2f9", "session_id": "d29b0807-8733-4f86-aa45-7d3b61879546", "model": "gpt-4o-mini"}}
+[
+    {
+        "test": "This is a test info log"
+    },
+    {
+        "test": "This is a test error log"
+    },
+    {
+        "timestamp": "2026-02-09T16:19:50.126181",
+        "level": "INFO",
+        "type": "user_input",
+        "metadata": {
+            "user_id": "9c0e2fd7-1be5-4171-bd8f-470357f96258",
+            "session_id": "9c171c36-ab7d-43ed-a507-6fd59076700f",
+            "model": "gpt-4o-mini"
+        }
+    },
+    {
+        "timestamp": "2026-02-09T16:19:50.126181",
+        "level": "INFO",
+        "type": "user_input",
+        "metadata": {
+            "user_id": "9c0e2fd7-1be5-4171-bd8f-470357f96258",
+            "session_id": "9c171c36-ab7d-43ed-a507-6fd59076700f",
+            "model": "gpt-4o-mini"
+        }
+    },
+    {
+        "timestamp": "2026-02-09T16:19:52.503452",
+        "level": "INFO",
+        "type": "model_response",
+        "model_response": "Hello! How can I assist you today?",
+        "metadata": {
+            "session_id": "9c171c36-ab7d-43ed-a507-6fd59076700f",
+            "model": "gpt-4o-mini",
+            "response_time_seconds": 2.311846,
+            "tokens_used": 35
+        }
+    },
+    {
+        "timestamp": "2026-02-09T16:19:52.503452",
+        "level": "INFO",
+        "type": "model_response",
+        "model_response": "Hello! How can I assist you today?",
+        "metadata": {
+            "session_id": "9c171c36-ab7d-43ed-a507-6fd59076700f",
+            "model": "gpt-4o-mini",
+            "response_time_seconds": 2.311846,
+            "tokens_used": 35
+        }
+    }
+]
