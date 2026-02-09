@@ -175,7 +175,4 @@ def main():
         print(f"ChatBot: {response}\n")
 
 if __name__ == "__main__":
-    logger = setup_logging()
-    logger.info(json.dumps({"test": "This is a test info log"}))
-    logger.error(json.dumps({"test": "This is a test error log"}))
     main()
